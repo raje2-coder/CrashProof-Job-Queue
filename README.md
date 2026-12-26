@@ -15,6 +15,7 @@ flowchart TD
     G -->|Job fails| J[Retry Mechanism]
     J -->|Retry limit reached| K[Dead Letter Queue]
     L[Worker Crash Recovery] --> C
+    
 ## Key Features
 - Job submission using Java
 - Redis-based job queue
