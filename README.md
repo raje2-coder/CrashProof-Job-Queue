@@ -13,7 +13,7 @@ flowchart TD
     G --> H[Update Job Status in Redis]
     H --> I[Dashboard]
     G -->|Job fails| J[Retry Mechanism]
-    J -->|Retry limit reached| K[Dead Letter Queue]
+    J --> K[Dead Letter Queue]
     L[Worker Crash Recovery] --> C
     
 ## Key Features
