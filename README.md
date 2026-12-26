@@ -1,16 +1,20 @@
 ## Architecture
-User submits an image URL
-        ↓
-Java Producer receives the job
-        ↓
-Redis stores the job
-        ↓
-Multiple Workers process jobs
-        ↓
-Redis updates job status
-        ↓
-Dashboard displays progress
 
+```mermaid
+flowchart TD
+    A[User submits Image URL] --> B[Java Producer / API]
+    B --> C[Redis Job Queue]
+    C --> D[Worker 1]
+    C --> E[Worker 2]
+    C --> F[Worker 3]
+    D --> G[Job Processing]
+    E --> G
+    F --> G
+    G --> H[Update Job Status in Redis]
+    H --> I[Dashboard]
+    G -->|Job fails| J[Retry Mechanism]
+    J -->|Retry limit reached| K[Dead Letter Queue]
+    L[Worker Crash Recovery] --> C
 ## Key Features
 - Job submission using Java
 - Redis-based job queue
