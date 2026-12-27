@@ -53,4 +53,10 @@ The project is currently in the initial development stage
 - Build the dashboard.
 - Test the system with 500 jobs.
 
+## Technology Stack
+
+- **Programming Language:** Java
+- **Message Broker:** Redis
+- **Version Control:** Git and GitHub
+- **Development Environment:** BlueJ / Java IDE
 
