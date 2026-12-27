@@ -41,7 +41,7 @@ flowchart TD
 
 The project is currently in the initial development stage
 - Java and Git setup completed.
-- GitHub repository created.
+- GitHub repository create
 - Basic project architecture planned.
 - Redis integration and job queue implementation are yet to be completed.
 
@@ -59,4 +59,36 @@ The project is currently in the initial development stage
 - **Message Broker:** Redis
 - **Version Control:** Git and GitHub
 - **Development Environment:** BlueJ / Java IDE
+
+## Project structure
+CrashProof-Job-Queue
+src
+  producer
+  worker
+  queue
+  dashboard
+
+README.md
+.gitignore
+
+## How to Run
+1. Install Java.
+2. Install Redis.
+3. Clone the project from GitHub.
+4. Run the Java application.
+
+## Future Improvements
+
+- Improve the job monitoring dashboard.
+- Add better error handling.
+- Improve worker performance.
+- Add support for more workers.
+- Improve job recovery and retry mechanisms.
+
+## Contributors
+
+- Project developed as part of a student project.
+
+
+
 
