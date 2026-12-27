@@ -14,7 +14,9 @@ flowchart TD
     H --> I[Dashboard]
     G -->|Job fails| J[Retry Mechanism]
     J --> K[Dead Letter Queue]
-    L[Worker Crash Recovery] --> C
+    L[Worker Crash Recovery] --> 
+    C
+    ```
     
 ## Key Features
 - Job submission using Java
